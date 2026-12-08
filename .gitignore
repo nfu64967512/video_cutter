@@ -1,0 +1,14 @@
+# 影片與輸出：檔案大，也屬於個人資料
+*.mp4
+*.mkv
+*.mov
+*.MOV
+*.avi
+# 模型權重、訓練資料與訓練輸出
+*.pt
+*.onnx
+datasets/
+runs/
+# Python
+__pycache__/
+*.pyc
